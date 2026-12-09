@@ -61,7 +61,7 @@ export function CartView() {
         <button type="button" onClick={clearCart} className="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-error underline underline-offset-4 self-center">
           Isprazni korpu
         </button>
-        <p className="font-body text-body-md text-light-on-surface-variant text-center">Demonstracija: plaćanje ne postoji.</p>
+      
       </aside>
     </div>
   );
