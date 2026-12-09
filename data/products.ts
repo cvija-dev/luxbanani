@@ -731,6 +731,7 @@ export const products: Product[] = [
     bestseller: false,
     rating: 4.6,
   },
+  {
    id: "p-031",
     slug: "dior-homme-intense",
     name: "Dior Homme Intense",
