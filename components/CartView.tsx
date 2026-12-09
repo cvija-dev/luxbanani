@@ -49,7 +49,7 @@ export function CartView() {
           </div>
           <div className="flex justify-between">
             <dt className="text-light-on-surface-variant">Dostava</dt>
-            <dd className="font-mono tabular-nums">Besplatno (demo)</dd>
+            <dd className="font-mono tabular-nums">Besplatno</dd>
           </div>
           <div className="flex justify-between pt-gutter-md border-t border-light-outline-variant text-title-lg">
             <dt className="font-headline">Ukupno</dt>
