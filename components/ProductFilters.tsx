@@ -94,10 +94,10 @@ export function ProductFilters({ value, onChange, brands, showGender = false, th
             className={input}
           >
             <option value="all">Sve cene</option>
-            <option value={100}>do $100</option>
-            <option value={150}>do $150</option>
-            <option value={200}>do $200</option>
-            <option value={300}>do $300</option>
+            <option value={100}>do 100 KM</option>
+            <option value={150}>do 150 KM</option>
+            <option value={200}>do 200 KM</option>
+            <option value={300}>do 300 KM</option>
           </select>
         </label>
         <label className="md:col-span-2 flex flex-col gap-1">
