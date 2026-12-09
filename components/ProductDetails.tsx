@@ -93,7 +93,7 @@ export function ProductDetails({ product }: { product: Product }) {
               <AddToCartButton slug={product.slug} quantity={qty} className="flex-1 sm:flex-none" />
               <Link href="/cart" className={btnSecondary}>Pogledaj korpu</Link>
             </div>
-            <p className="font-body text-body-md text-light-on-surface-variant">Maksimalno {MAX_QTY} komada po proizvodu. Demonstracija — plaćanje ne postoji.</p>
+            <p className="font-body text-body-md text-light-on-surface-variant">Maksimalno {MAX_QTY} komada po proizvodu.</p>
           </div>
         </div>
       </div>
