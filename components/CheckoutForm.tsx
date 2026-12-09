@@ -115,9 +115,7 @@ export function CheckoutForm({ onSubmit, disabled }: Props) {
         </div>
       </div>
 
-      <div className="border border-gold bg-gold-soft/40 rounded-sm px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">
-        <strong className="font-semibold">Ovo je demonstracija.</strong> Nema plaćanja, podaci se ne šalju na server i ne čuvaju, a porudžbina nije stvarna.
-      </div>
+    
 
       <button type="submit" disabled={disabled} className={`${btnPrimary} w-full sm:w-auto sm:self-start`}>
         Poruči 
