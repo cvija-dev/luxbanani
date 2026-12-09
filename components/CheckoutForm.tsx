@@ -120,7 +120,7 @@ export function CheckoutForm({ onSubmit, disabled }: Props) {
       </div>
 
       <button type="submit" disabled={disabled} className={`${btnPrimary} w-full sm:w-auto sm:self-start`}>
-        Poruči (demo)
+        Poruči 
       </button>
     </form>
   );
