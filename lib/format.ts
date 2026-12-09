@@ -1,7 +1,7 @@
 export const MAX_QTY = 10;
 
 export function formatPrice(value: number): string {
-  return `$${value.toFixed(value % 1 === 0 ? 0 : 2)}`;
+  return `${value.toFixed(value % 1 === 0 ? 0 : 2)} KM`;
 }
 
 export function generateOrderNumber(): string {
