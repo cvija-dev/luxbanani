@@ -16,7 +16,7 @@ export interface Product {
   name: string;
   brand: string;
   gender: Gender;
-  price: number; // USD
+  price: number; 
   sizeMl: number;
   concentration: string;
   image: string;
