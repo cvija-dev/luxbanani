@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
 import { CheckoutView } from "@/components/CheckoutView";
 
-export const metadata: Metadata = {
-  title: "Završetak porudžbine",
-  description: "Demonstracioni checkout: unesite podatke za dostavu. Plaćanje ne postoji i ništa se ne šalje.",
-  robots: { index: false },
-};
+
 
 export default function CheckoutPage() {
   return (
