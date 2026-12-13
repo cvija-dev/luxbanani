@@ -8,8 +8,8 @@ export interface Recommendation {
   maxScore: number;
 }
 
-// Težine: porodica i ličnost su najvažnije, zatim prilika i intenzitet.
-const W = { family: 3, personality: 3, occasion: 2, intensity: 2 } as const;
+// Težine: porodica i ličnost su najvažnije, zatim prilika, intenzitet i cena.
+const W = { family: 3, personality: 3, occasion: 2, intensity: 2, price: 2 } as const;
 
 /** answers: id koraka -> id izabrane opcije */
 export function recommend(answers: Record<string, string>, limit = 3): Recommendation[] {
@@ -18,6 +18,9 @@ export function recommend(answers: Record<string, string>, limit = 3): Recommend
     return opt ? [opt] : [];
   });
 
+  const genderFilter = chosen.map((o) => o.weights.gender).find(Boolean);
+  const pool = genderFilter ? products.filter((p) => p.gender === genderFilter) : products;
+
   const maxScore = chosen.reduce((sum, o) => {
     const w = o.weights;
     return (
@@ -25,11 +28,12 @@ export function recommend(answers: Record<string, string>, limit = 3): Recommend
       (w.family ? W.family : 0) +
       (w.personality ? W.personality : 0) +
       (w.occasion ? W.occasion : 0) +
-      (w.intensity ? W.intensity : 0)
+      (w.intensity ? W.intensity : 0) +
+      (w.maxPrice ? W.price : 0)
     );
   }, 0);
 
-  return products
+  return pool
     .map((product) => {
       let score = 0;
       for (const o of chosen) {
@@ -38,6 +42,7 @@ export function recommend(answers: Record<string, string>, limit = 3): Recommend
         if (w.personality && w.personality.some((p) => product.personalities.includes(p))) score += W.personality;
         if (w.occasion && product.occasions.includes(w.occasion)) score += W.occasion;
         if (w.intensity && product.intensity === w.intensity) score += W.intensity;
+        if (w.maxPrice && product.price <= w.maxPrice) score += W.price;
       }
       return { product, score, maxScore };
     })
