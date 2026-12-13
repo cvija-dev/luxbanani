@@ -44,11 +44,11 @@ export function ScentQuiz() {
       <div className="max-w-3xl mx-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-8 md:p-12">
         <div className="flex items-center justify-between gap-gutter-md pb-gutter-lg mb-gutter-xl border-b border-light-outline-variant">
           <span className="font-label text-label-sm uppercase text-light-secondary" aria-live="polite">
-            {finished ? "Rezultat" : `Korak ${step + 1} od ${total} · ${current.label}`}
+            {finished ? "Rezultat" : `Pitanje ${step + 1} od ${total} · ${current.label}`}
           </span>
           <div className="flex items-center gap-2" aria-hidden>
             {quizSteps.map((s, i) => (
-              <span key={s.id} className={`w-6 sm:w-8 h-1.5 rounded-full transition-colors duration-state-change ${i <= (finished ? total : step) ? "bg-gold" : "bg-light-outline-variant"}`} />
+              <span key={s.id} className={`w-3 sm:w-6 h-1.5 rounded-full transition-colors duration-state-change ${i <= (finished ? total : step) ? "bg-gold" : "bg-light-outline-variant"}`} />
             ))}
           </div>
         </div>
