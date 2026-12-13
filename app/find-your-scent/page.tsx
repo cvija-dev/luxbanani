@@ -8,7 +8,7 @@ import { btnGold } from "@/lib/styles";
 
 export const metadata: Metadata = {
   title: "Pronađi svoj miris",
-  description: "Odgovorite na pet kratkih pitanja o ličnosti, stilu života, mirisnoj porodici, prilici i intenzitetu i dobijte preporuku parfema.",
+  description: "Odgovorite na deset kratkih pitanja o ličnosti, stilu, mirisnim notama, prilici, intenzitetu i budžetu i dobijte preporuku parfema.",
 };
 
 export default function FindYourScentPage() {
