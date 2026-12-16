@@ -34,7 +34,7 @@ export default function WomenPage() {
       <section id="womens-icons" className="max-w-[1280px] mx-auto w-full px-5 md:px-page-margin py-12 md:py-section scroll-mt-24">
         <div className="mb-gutter-xl">
           <span className="font-label text-label-sm uppercase text-light-secondary">Kultni potpisi</span>
-          <h2 className="font-display text-display-md-mobile md:text-display-md text-light-on-surface mt-1">Petnaest ženskih potpisa</h2>
+          <h2 className="font-display text-display-md-mobile md:text-display-md text-light-on-surface mt-1">Ženskih potpisi</h2>
         </div>
         <ProductCatalog products={getProductsByGender("women")} layout="horizontal" />
       </section>
