@@ -22,7 +22,7 @@ export default function MenPage() {
             <p className="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
               Tamno drvo, sveži citrusi i dimni mineralni akordi stvoreni za moderno samopouzdanje — od dnevnog stila do večernjih izlazaka.
             </p>
-            <Link href="#mens-icons" className={btnGold}>Istraži ikone</Link>
+            <Link href="#mens-icons" className={btnGold}>Istraži kolekciju</Link>
           </div>
           <div className="lg:col-span-6">
             <div className="relative rounded-sm overflow-hidden border border-dark-outline-variant aspect-[16/10]">
