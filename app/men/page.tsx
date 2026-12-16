@@ -34,7 +34,7 @@ export default function MenPage() {
       <section id="mens-icons" className="max-w-[1280px] mx-auto w-full px-5 md:px-page-margin py-12 md:py-section scroll-mt-24">
         <div className="mb-gutter-xl">
           <span className="font-label text-label-sm uppercase text-dark-secondary">Kultni potpisi</span>
-          <h2 className="font-display text-display-md-mobile md:text-display-md text-dark-on-surface mt-1">Petnaest muških potpisa</h2>
+          <h2 className="font-display text-display-md-mobile md:text-display-md text-dark-on-surface mt-1">Muških potpisi</h2>
         </div>
         <ProductCatalog products={getProductsByGender("men")} theme="dark" layout="horizontal" />
       </section>
